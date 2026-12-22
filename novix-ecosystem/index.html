@@ -90,6 +90,11 @@ body.nexora-light-mode{--bg:#edf1f8;--surface:#fff;--surface2:#f3f5fb;--surface3
 .quest-left{max-width:650px}.quest-kicker{font-size:11px;font-weight:800;letter-spacing:1.4px;color:#b58aff}.daily-quest h2{font-size:clamp(18px,2.5vw,25px);margin:9px 0}.daily-quest p{font-size:12px;line-height:1.9;color:var(--muted);margin:0 0 10px}.quest-reward{font-size:11px;color:var(--muted)}.quest-reward b{color:#f2c45c;margin-right:6px}.quest-actions{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:150px}.quest-status{font-size:10px;color:var(--muted);text-align:center}.daily-quest.completed{border-color:#32d6a077;background:radial-gradient(circle at 90% 0%,#32d6a022,transparent 45%),var(--card)}.daily-quest.completed .quest-kicker{color:#32d6a0}@keyframes questFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-7px) rotate(12deg)}}
 @media(max-width:650px){.daily-quest{align-items:stretch;flex-direction:column;padding:17px}.quest-actions{align-items:stretch}.quest-actions .btn{width:100%}}
 
+/* Ensure social OAuth options stay visible on the hosted login screen */
+#authScreen .social-auth-separator,#authScreen .social-auth-buttons{display:flex!important;visibility:visible!important;opacity:1!important;position:relative!important;z-index:5!important}
+#authScreen .social-auth-buttons{flex-direction:column!important;gap:10px!important;margin:12px 0!important}
+#authScreen .social-auth-btn{display:flex!important;visibility:visible!important;opacity:1!important;min-height:46px!important;width:100%!important}
+#authScreen .social-auth-separator{align-items:center!important;justify-content:center!important}
 /* NOVIX social OAuth sign-in buttons */
 .social-auth-separator{display:flex;align-items:center;gap:12px;margin:18px 0 13px;color:var(--muted,#9ca3af);font-size:12px}
 .social-auth-separator:before,.social-auth-separator:after{content:"";height:1px;flex:1;background:var(--border,#30384a)}

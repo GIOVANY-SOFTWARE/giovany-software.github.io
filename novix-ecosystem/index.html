@@ -123,12 +123,12 @@ body.nexora-light-mode{--bg:#edf1f8;--surface:#fff;--surface2:#f3f5fb;--surface3
    <div class="field-wrap"><label>كلمة المرور</label><input class="field" id="authPassword" type="password" autocomplete="current-password" minlength="8" required placeholder="8 أحرف على الأقل"></div>
    <div class="field-wrap hidden" id="confirmWrap"><label>تأكيد كلمة المرور</label><input class="field" id="authConfirm" type="password" minlength="8" placeholder="أعد كتابة كلمة المرور"></div>
    <button class="btn primary auth-submit" id="authSubmit" type="submit">تسجيل الدخول ←</button><div class="auth-error" id="authError"></div>
+   <div class="social-auth-separator"><span>أو سجّل الدخول باستخدام</span></div>
+   <div class="social-auth-buttons" style="display:flex!important;flex-direction:column!important;gap:10px!important;margin:14px 0!important">
+    <button type="button" class="social-auth-btn google-auth" style="display:flex!important;visibility:visible!important;opacity:1!important;width:100%!important;min-height:46px!important" onclick="novixSocialLogin('google')"><span class="social-auth-icon">G</span><span>Continue with Google</span></button>
+    <button type="button" class="social-auth-btn facebook-auth" style="display:flex!important;visibility:visible!important;opacity:1!important;width:100%!important;min-height:46px!important" onclick="novixSocialLogin('facebook')"><span class="social-auth-icon">f</span><span>Continue with Facebook</span></button>
+   </div>
   </form>
-  <div class="social-auth-separator"><span>أو سجّل الدخول باستخدام</span></div>
-  <div class="social-auth-buttons">
-   <button type="button" class="social-auth-btn google-auth" onclick="novixSocialLogin('google')"><span class="social-auth-icon">G</span><span>Continue with Google</span></button>
-   <button type="button" class="social-auth-btn facebook-auth" onclick="novixSocialLogin('facebook')"><span class="social-auth-icon">f</span><span>Continue with Facebook</span></button>
-  </div>
   <div class="auth-note">☁️ متصل بخادم Supabase السحابي: حساباتك وبياناتك ومشاركاتك محمية ومزامنة تلقائيًا عبر جميع أجهزتك.</div>
  </div></div>
 </section>
